@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.data/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+
+# Original photos can contain location data. Only the cleaned copies in public/photos are shared.
+photos/*/

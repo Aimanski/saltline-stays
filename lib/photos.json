@@ -1,0 +1,228 @@
+{
+  "opening": [
+    {
+      "src": "/photos/opening/003020cfee29.webp",
+      "width": 2000,
+      "height": 1428,
+      "caption": "Sunset",
+      "by": "Dave Hoefler",
+      "url": "https://unsplash.com/photos/brown-cliff-near-beach-J8ySAkyXkmk"
+    }
+  ],
+  "pilot-house": [
+    {
+      "src": "/photos/pilot-house/b157c6f1a613.webp",
+      "width": 2000,
+      "height": 1500,
+      "caption": "Front",
+      "by": "Brett Wharton",
+      "url": "https://unsplash.com/photos/a-large-house-with-a-front-yard-IslNMR8-jww",
+      "focus": "50% 45%"
+    },
+    {
+      "src": "/photos/pilot-house/7f62dad1a39f.webp",
+      "width": 2000,
+      "height": 1500,
+      "caption": "Sitting room",
+      "by": "Magic Fan",
+      "url": "https://unsplash.com/photos/an-ornate-room-with-red-velvet-chaise-lounge-and-chairs-6GR_D0XMeyA"
+    },
+    {
+      "src": "/photos/pilot-house/5986a94ffa56.webp",
+      "width": 2000,
+      "height": 1334,
+      "caption": "Bedroom",
+      "by": "Metin Ozer",
+      "url": "https://unsplash.com/photos/a-bedroom-with-a-bed-and-a-window-FOC6MRRYddg"
+    }
+  ],
+  "haystack-cottage": [
+    {
+      "src": "/photos/haystack-cottage/62788f918382.webp",
+      "width": 2000,
+      "height": 1330,
+      "caption": "Beach side",
+      "by": "Matt Artz",
+      "url": "https://unsplash.com/photos/white-concrete-house-near-sea-llCC6EcgEZs",
+      "focus": "50% 55%"
+    },
+    {
+      "src": "/photos/haystack-cottage/ddd82741ef3a.webp",
+      "width": 2000,
+      "height": 1333,
+      "caption": "Wood stove",
+      "by": "Clay Banks",
+      "url": "https://unsplash.com/photos/a-living-room-with-a-fire-place-in-the-middle-of-it-QA7cVisCbs0"
+    },
+    {
+      "src": "/photos/haystack-cottage/bb98d7c88704.webp",
+      "width": 2000,
+      "height": 1333,
+      "caption": "Bedroom",
+      "by": "amelia elite",
+      "url": "https://unsplash.com/photos/a-bright-coastal-themed-bedroom-with-a-large-bed-d6jN8t0GUF4"
+    }
+  ],
+  "neahkahnie-aframe": [
+    {
+      "src": "/photos/neahkahnie-aframe/440caf6a177b.webp",
+      "width": 2000,
+      "height": 1333,
+      "caption": "Cabin",
+      "by": "Clay Banks",
+      "url": "https://unsplash.com/photos/a-small-cabin-in-the-middle-of-a-forest-STB9w0fjxxc",
+      "focus": "70% 60%"
+    },
+    {
+      "src": "/photos/neahkahnie-aframe/bfb3a8135e36.webp",
+      "width": 2000,
+      "height": 1333,
+      "caption": "Living room",
+      "by": "Clay Banks",
+      "url": "https://unsplash.com/photos/a-living-room-with-a-fire-place-inside-of-it-f_6yPIgDxxs"
+    },
+    {
+      "src": "/photos/neahkahnie-aframe/a8eecd716d72.webp",
+      "width": 2000,
+      "height": 1333,
+      "caption": "Bedroom",
+      "by": "Clay Banks",
+      "url": "https://unsplash.com/photos/a-bedroom-with-two-beds-and-a-desk-rP0OTFdVaak"
+    }
+  ],
+  "netarts-boathouse": [
+    {
+      "src": "/photos/netarts-boathouse/ce16c324c7d0.webp",
+      "width": 2000,
+      "height": 1333,
+      "caption": "On the water",
+      "by": "Lo Sarno",
+      "url": "https://unsplash.com/photos/brown-wooden-house-on-body-of-water-during-daytime--fdzi6OjKbI",
+      "focus": "55% 50%"
+    },
+    {
+      "src": "/photos/netarts-boathouse/1af50a4b3ada.webp",
+      "width": 2000,
+      "height": 1500,
+      "caption": "Water view",
+      "by": "Shay",
+      "url": "https://unsplash.com/photos/a-living-room-with-a-large-window-overlooking-the-ocean-Teyc14gGM3E"
+    },
+    {
+      "src": "/photos/netarts-boathouse/579bc7bc27de.webp",
+      "width": 2000,
+      "height": 1333,
+      "caption": "Bedroom",
+      "by": "Franco Debartolo",
+      "url": "https://unsplash.com/photos/bedroom-with-a-large-window-overlooking-a-beautiful-blue-lake-tZOoVDaxsuA"
+    }
+  ],
+  "dory-modern": [
+    {
+      "src": "/photos/dory-modern/3e8ebd0317f1.webp",
+      "width": 2000,
+      "height": 1125,
+      "caption": "Dusk",
+      "by": "islam allam",
+      "url": "https://unsplash.com/photos/a-house-with-a-lot-of-windows-and-a-lot-of-trees-ePC_72F8kGU",
+      "focus": "50% 50%"
+    },
+    {
+      "src": "/photos/dory-modern/33d4c1d19e2d.webp",
+      "width": 2000,
+      "height": 1250,
+      "caption": "Living room",
+      "by": "Prydumano Design",
+      "url": "https://unsplash.com/photos/a-modern-living-room-with-a-large-window-vIbxvHj9m9g"
+    },
+    {
+      "src": "/photos/dory-modern/4c1fd6de5deb.webp",
+      "width": 2000,
+      "height": 1333,
+      "caption": "Bedroom",
+      "by": "Roberto Nickson",
+      "url": "https://unsplash.com/photos/white-mattress-beside-sectional-sofa-emqnSQwQQDo"
+    }
+  ],
+  "yaquina-keepers": [
+    {
+      "src": "/photos/yaquina-keepers/b980464f8786.webp",
+      "width": 2000,
+      "height": 1353,
+      "caption": "Lighthouse",
+      "by": "Jackson Eaves",
+      "url": "https://unsplash.com/photos/white-and-brown-concrete-house-on-brown-rock-formation-beside-body-of-water-during-daytime-nMEN386HXfU",
+      "focus": "58% 12%"
+    },
+    {
+      "src": "/photos/yaquina-keepers/829dea5cf5f0.webp",
+      "width": 2000,
+      "height": 1500,
+      "caption": "Window seats",
+      "by": "Richard Rawlings",
+      "url": "https://unsplash.com/photos/white-and-gray-bed-near-window-bggI_34tb_U"
+    },
+    {
+      "src": "/photos/yaquina-keepers/8ba2c21291ca.webp",
+      "width": 2000,
+      "height": 1333,
+      "caption": "Bedroom",
+      "by": "Clay Banks",
+      "url": "https://unsplash.com/photos/a-bedroom-with-a-bed-and-a-chair-in-it-LeqHBBRHZUE"
+    }
+  ],
+  "silver-trailer": [
+    {
+      "src": "/photos/silver-trailer/b15efd2bdbc8.webp",
+      "width": 2000,
+      "height": 1333,
+      "caption": "By the ocean",
+      "by": "Fabio Sasso",
+      "url": "https://unsplash.com/photos/silver-airstream-trailer-parked-by-the-ocean-ttt58Ozyh1Y",
+      "focus": "55% 60%"
+    },
+    {
+      "src": "/photos/silver-trailer/1875df68f475.webp",
+      "width": 2000,
+      "height": 1325,
+      "caption": "Dinette",
+      "by": "Jens Behrmann",
+      "url": "https://unsplash.com/photos/plates-on-table-ytCIoFDsHQw"
+    },
+    {
+      "src": "/photos/silver-trailer/c34367fbccba.webp",
+      "width": 2000,
+      "height": 1335,
+      "caption": "Bed",
+      "by": "manny PANTOJA",
+      "url": "https://unsplash.com/photos/four-pillows-on-quilted-white-bed-near-blue-door-and-window-with-white-curtain-inside-well-lighted-room-iK3myuWjos4"
+    }
+  ],
+  "cranberry-farmhouse": [
+    {
+      "src": "/photos/cranberry-farmhouse/6998ab1f7fa1.webp",
+      "width": 2000,
+      "height": 1333,
+      "caption": "Porch",
+      "by": "Zac Gudakov",
+      "url": "https://unsplash.com/photos/red-and-white-house-with-green-grass-lawn-xRihZSjAW2k",
+      "focus": "50% 35%"
+    },
+    {
+      "src": "/photos/cranberry-farmhouse/e5601b48e207.webp",
+      "width": 2000,
+      "height": 1333,
+      "caption": "Kitchen",
+      "by": "Clay Banks",
+      "url": "https://unsplash.com/photos/a-charming-well-lit-kitchen-with-rustic-details-9SndaxCJZcs"
+    },
+    {
+      "src": "/photos/cranberry-farmhouse/8744e5d64f5f.webp",
+      "width": 2000,
+      "height": 1333,
+      "caption": "Dining room",
+      "by": "Clay Banks",
+      "url": "https://unsplash.com/photos/a-dining-room-with-a-wooden-table-and-a-chandelier-KLPARZr59Vs"
+    }
+  ]
+}
